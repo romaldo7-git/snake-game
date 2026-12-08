@@ -1,4 +1,4 @@
-# src/game.py
+# src/game.py - папка нашего проекта
 import pygame
 import sys
 

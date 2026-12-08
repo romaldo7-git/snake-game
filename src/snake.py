@@ -1,4 +1,4 @@
-# src/snake.py
+# src/snake.py - папка нашего проекта
 import pygame
 from src.config import CELL_SIZE
 
